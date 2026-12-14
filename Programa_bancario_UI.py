@@ -515,7 +515,4 @@ mostrar_inicio()
 
 ventana.mainloop()
 
-
-# TRAKA DE LOS TRAKAS 
-
-# TRAKA DE LOS TRAKAS 2
+# Este es un comentario nuevo
