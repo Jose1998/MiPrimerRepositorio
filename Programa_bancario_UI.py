@@ -517,3 +517,5 @@ ventana.mainloop()
 
 
 # TRAKA DE LOS TRAKAS 
+
+# TRAKA DE LOS TRAKAS 2
