@@ -514,3 +514,6 @@ ctk.CTkButton(
 mostrar_inicio()
 
 ventana.mainloop()
+
+
+# TRAKA DE LOS TRAKAS 
